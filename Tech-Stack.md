@@ -1,0 +1,47 @@
+Faraday employs the following technologies.
+
+# Client
+
+* [_Angular 2_](https://angular.io/)
+* [_RxJS_ Reactive Extensions](http://reactivex.io/)
+* [Google _Material Design_](https://www.google.com/design/spec/material-design/introduction.html)
+    * [Angular Material](https://material.angular.io/)&mdash;Google's Angular 2 implementation
+    * [Material Design Light](https://getmdl.io/)&mdash;Google's "light" implementation
+    * [Materialize](http://materializecss.com/)&mdash;another implementation
+    * [Material Up](http://www.materialup.com/)&mdash;resources, inspiration
+    * [Material Palette](http://www.materialpalette.com/)&mdash;color picker
+
+# Server
+
+* [_Node_ Javascript runtime](https://nodejs.org/)
+* [_Hapi_ HTTP API framework](http://hapijs.com/)
+* [_Bookshelf_ Javascript ORM](http://bookshelfjs.org/)
+* [_Knex_ SQL query builder](http://knexjs.org/)
+* [_PostgreSQL_ Relational Database](http://www.postgresql.org/)
+    * [Easy Mac Install](http://postgresapp.com/)
+
+# Tool Chain
+
+* [Jetbrains _Webstorm_](https://www.jetbrains.com/webstorm/) (Recommended)
+* [_Gulp_ Streaming Build System](http://gulpjs.com/)
+* [_Webpack_ Module Bundler](https://webpack.github.io/)
+* [_TypeScript_](https://www.typescriptlang.org/)
+* [_Postman_ REST Tool](https://www.getpostman.com/)
+* [_Git_](https://git-scm.com/)
+    * [_Git_ Book](https://git-scm.com/doc)
+    * [Atlassian Git Tutorial](https://www.atlassian.com/git/)
+    * [Learn Git Branching](http://learngitbranching.js.org/)
+    * [Git for Computer Scientists](http://eagain.net/articles/git-for-computer-scientists/)
+
+# API Design
+
+* [Best Practices for Designing a Pragmatic RESTful API](http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api)
+    * [REST API by the author](http://dev.enchant.com/api/v1)
+* [10 Best Practices for Better RESTful API](http://blog.mwaysolutions.com/2014/06/05/10-best-practices-for-better-restful-api/)
+* [Principles of good RESTful API Design](https://codeplanet.io/principles-good-restful-api-design/)
+* [How to design a REST API](http://blog.octo.com/en/design-a-rest-api/)
+* [REST API Resources](http://www.restapitutorial.com/resources.html)
+
+# Helpful Links
+
+* [Javascript Compatability Table](https://kangax.github.io/compat-table/es6/)
