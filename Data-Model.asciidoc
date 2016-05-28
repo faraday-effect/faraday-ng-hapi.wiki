@@ -26,12 +26,21 @@ These are the blue tables in the ERD.
 
 Details on a course.
 
-prefix_id
-number::Course "number", although stored as a string to allow for alpha-numeric course identifiers
+`number`:: Course "number", although stored as a string to allow for alpha-numeric course identifiers
   (e.g., `200A`).
-
+`title`:: Title for the course
+`prefix_id`:: Row in the `prefix` table containing the prefix for this course (e.g., 'COS', 'ENP')
+`dept_id``:: Row in the `dept` table of the department from which this course is taught
 
 == `Offering`
+
+A course can be offered many times.
+In each offering, the structure and content of the course may change.
+Each instance of a course, including the activities and evaluations included in the course,
+correspond to a single offering.
+
+`course_id`:: The `course` instance of which this is an offering
+`term_id`:: The `term` in which this course is taught
 
 == `Section`
 
