@@ -1,18 +1,57 @@
-= Introduction
+= General
+
+== Primary Keys
+
+Most tables have a simple, synthetic, integer-valued primary key called `id`.
+
+== Foreign Keys
+
+Foreign keys are generally of the form `xxx_id: int (FK)`,
+where `xxx` is named for table at the other end of the relationship.
+
+== Associative Tables
 
 Because they're easy to identify in the ERD,
 most associative tables are not detailed in this document.
 Associative table:
 
 - Have the _many_ end of two (or more) relationships to other tables
-- Include two (or more) fields like `xxx_id: int (FK)`
-  where `xxx` is named for the associated table
+- Include two (or more) foreign keys
 
-= Information About People
+= Course Information
+
+These are the blue tables in the ERD.
+
+== `Course`
+
+Details on a course.
+
+prefix_id
+number::Course "number", although stored as a string to allow for alpha-numeric course identifiers
+  (e.g., `200A`).
+
+
+== `Offering`
+
+== `Section`
+
+= People
+
+These are the orange tables in the ERD.
 
 == `Person`
 
+Generic table storing information about people in the system.
+Fields are self explanatory.
+
 == `Student`
+
+Associative table between `section` and `person`
+to indicate a student enrolled in the section of the course.
+
+`id`:: Simple primary key to be used by foreign keys in other tables.
+  (Not sure that `bookshelf.js` supports compound foreign keys.)
+
 
 == `Instructor`
 
