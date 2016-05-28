@@ -205,8 +205,39 @@ without restricting instructors to any particular structure.
 
 == `Activity`
 
+An `activity` is a single segment of a class
+with identifiable boundaries and specific learning outcomes.
+Examples include a lecture, group discussion, or lab exercise.
+
+`seq`:: Sequence number allowing the activity to be ordered within a `topic`
+`description`:: Description of the activity
+`duration`:: Expected duration of the activity (minutes)
+`details`:: JSON object capturing the details of the activity
 
 == `Intended Outcome`
+
+Activities are mapped to `course_outcome`s by this associative table.
+
+`discussion`:: Description of how the activity is intended to meet the course outcome.
+
 == `Class`
+
+As mentioned previously,
+a _class_ is a single meeting of a course.
+The `class` table represents such a meeting.
+While the `topic` and `activity` tables represent planned or expected content of a course
+(typically appearing in a course syllabus),
+the `class` table captures the actual conduct, timing, and progress or a course offering.
+
+`date`:: Date on which the class is held
+`section_id`:: Section of that class that met
+`reflection`:: Comments made by the instructor regarding the class;
+   intended to inform planning of a future offering of the course
+
+Because an instance of `class` captures one meeting of one `section`,
+the number of instances of `class` for a given `course` `offering` will be the product 
+of the number of meetings of the `course` during the `term`
+times the number of `section`s.
+
 == `Class Activity`
 == `Evaluation`
