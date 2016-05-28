@@ -83,13 +83,12 @@ Details on a course.
 
 == `Offering`
 
-A course can be offered many times.
+A course can be offered multiple times over multiple terms.
 In each offering, the structure and content of the course may change.
 Each instance of a course, including the activities and evaluations included in the course,
 correspond to a single offering.
 
-`course_id`:: The `course` instance of which this is an offering
-`term_id`:: The `term` in which this course is taught
+This table associates a `course` with each `term` in which it is offered.
 
 == `Section`
 
@@ -121,3 +120,46 @@ to indicate a student enrolled in the section of the course.
 
 Associative table between `section` and `person`
 to indicate the person who teaches a given section
+
+= Outcomes
+
+These tables are colored green in the ERD.
+
+An _outcome_ captures the knowledge or skill acquired by a student
+as the result of taking a course.
+
+== `Knowledge Area`
+
+A knowledge area (KA) groups together learning outcomes for easier comprehension.
+The name for this table comes from the ACM/IEEE model curriculum for Computer Science.
+
+`title`:: Title for this KA
+`description`:: More detailed description of the KA
+
+== `Learning Outcome`
+
+A learning outcome is a specific outcome that:
+
+- Drives course activity 
+- Can be measured by evaluating students
+
+`title`:: Title of the learning outcome
+`description`:: More detailed information on the outcome
+`knowledge_area_id`:: Reference to the `knowledge_area` containing this outcome
+
+== `Course Outcome`
+
+Not all learning outcomes are addressed by every course.
+This associative table connects a `course` with all its `learning_outcome`s.
+
+`id`:: Simple synthetic key for reference from other tables
+`discussion`:: Discussion of how the `course` meets the `learning_outcome`
+
+= Teaching
+
+== `Topic'
+== `Activity`
+== `Intended Outcome`
+== `Class`
+== `Class Activity`
+== `Evaluation`
