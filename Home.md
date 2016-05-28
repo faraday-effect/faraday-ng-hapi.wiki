@@ -2,4 +2,5 @@
 
 Welcome to the Faraday wiki.
 
-* [[Faraday Tech Stack|Tech Stack]]
+* [[Tech Stack|Tech Stack]]
+* [[Data Model|Data Model]]
