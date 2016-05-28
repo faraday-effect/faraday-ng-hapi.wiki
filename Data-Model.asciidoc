@@ -1,0 +1,20 @@
+= Introduction
+
+Because they're easy to identify in the ERD,
+most associative tables are not detailed in this document.
+Associative table:
+
+- Have the _many_ end of two (or more) relationships to other tables
+- Include two (or more) fields like `xxx_id: int (FK)`
+  where `xxx` is named for the associated table
+
+= Information About People
+
+== `Person`
+
+== `Student`
+
+== `Instructor`
+
+Associative table between `section` and `person`
+to indicate the person who teaches a given section
