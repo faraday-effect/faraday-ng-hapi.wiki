@@ -18,7 +18,56 @@ Associative table:
 - Have the _many_ end of two (or more) relationships to other tables
 - Include two (or more) foreign keys
 
-= Course Information
+= Administravia
+
+These tables are yellow in the ERD.
+
+== `Dept`
+
+An academic department
+
+`name`:: Department name
+
+== `Prefix`
+
+Course prefix (e.g., `COS`, `PHY`)
+
+`name`:: Course prefix
+
+== `Dept Prefix`
+
+Many-to-many relationship between `department` and `prefix`,
+capturing those course prefixes that are taught by a department.
+Provides a convenient way to filter course prefixes
+when adding a new course for a department.
+
+== `Term`
+
+A single academic term.
+The design for this table is intentionally very flexible to accommodate institutions
+that do not observe a traditional western semester model.
+Terms can begin and end on arbitrary dates and even overlap.
+Note that traditional semesters can still be represented.
+
+`name`:: Name for the term (e.g., `Fall 2016`, `Interterm 2017`)
+`start_date`:: Beginning date of the term
+`end_date`:: Final date of the term
+
+== `Period`
+
+Time period for a single class.
+
+`weekday`:: Day of week; the ERD omits a code table containing the days of the week,
+   which will be hard-coded; they are unlikely to change during the life of the system
+`start_time`:: Start time of the period on a given day (e.g., `11:00`)
+`end_time`:: End time of the period (e.g., `11:50`)
+
+== `Weekly Schedule`
+
+Associative entity that connects a course `section` with the `period`s 
+during which the section meets.
+
+= Courses
 
 These are the blue tables in the ERD.
 
