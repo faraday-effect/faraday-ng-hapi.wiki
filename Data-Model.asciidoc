@@ -70,7 +70,7 @@ Time period for a single class.
 `weekday`:: Day of week; the ERD omits a code table containing the days of the week,
    which will be hard-coded; they are unlikely to change during the life of the system
 `start_time`:: Start time of the period on a given day (e.g., `11:00`)
-`end_time`:: End time of the period (e.g., `11:50`)
+`stop_time`:: End time of the period (e.g., `11:50`)
 
 == `Weekly Schedule`
 
@@ -240,4 +240,19 @@ of the number of meetings of the `course` during the `term`
 times the number of `section`s.
 
 == `Class Activity`
+
+This table captures details on the conduct of a planned `activity` during an actual `class`.
+It associates an instance of `class` with an instance of `activity`
+
+`start_time`:: When the activity actually began in class
+`stop_time`:: When the activity actually concluded
+`complete`:: Whether the activity was completed during the `class` session
+`reflection`:: Space for the instructor to reflect on the classroom activity;
+   useful for planning future `offering`s of the `course`
+
+The `start_time` and `stop_time` provide:
+
+- A timeline of the conduct of the class session
+- A mechanism for comparing actual time spent with the planned `duration` of the `activity`
+
 == `Evaluation`
