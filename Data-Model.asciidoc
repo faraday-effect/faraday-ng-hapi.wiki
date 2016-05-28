@@ -44,6 +44,12 @@ correspond to a single offering.
 
 == `Section`
 
+An course offering can have multiple sections taught.
+
+`title`:: Title of this section (e.g., `Section 2`)
+`reg_number`:: Registration number for this section (e.g., course registration number)
+`offering_id`:: Section's course offering instance
+
 = People
 
 These are the orange tables in the ERD.
