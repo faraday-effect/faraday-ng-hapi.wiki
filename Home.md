@@ -1,1 +1,5 @@
-Welcome to the faraday wiki!
+# Faraday
+
+Welcome to the Faraday wiki.
+
+
