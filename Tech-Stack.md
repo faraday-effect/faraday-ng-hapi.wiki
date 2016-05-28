@@ -1,6 +1,8 @@
+# Faraday Tech Stack
+
 Faraday employs the following technologies.
 
-# Client
+## Client
 
 * [_Angular 2_](https://angular.io/)
 * [_RxJS_ Reactive Extensions](http://reactivex.io/)
@@ -11,7 +13,7 @@ Faraday employs the following technologies.
     * [Material Up](http://www.materialup.com/)&mdash;resources, inspiration
     * [Material Palette](http://www.materialpalette.com/)&mdash;color picker
 
-# Server
+## Server
 
 * [_Node_ Javascript runtime](https://nodejs.org/)
 * [_Hapi_ HTTP API framework](http://hapijs.com/)
@@ -20,7 +22,7 @@ Faraday employs the following technologies.
 * [_PostgreSQL_ Relational Database](http://www.postgresql.org/)
     * [Easy Mac Install](http://postgresapp.com/)
 
-# Tool Chain
+## Tool Chain
 
 * [Jetbrains _Webstorm_](https://www.jetbrains.com/webstorm/) (Recommended)
 * [_Gulp_ Streaming Build System](http://gulpjs.com/)
@@ -33,7 +35,7 @@ Faraday employs the following technologies.
     * [Learn Git Branching](http://learngitbranching.js.org/)
     * [Git for Computer Scientists](http://eagain.net/articles/git-for-computer-scientists/)
 
-# API Design
+## API Design
 
 * [Best Practices for Designing a Pragmatic RESTful API](http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api)
     * [REST API by the author](http://dev.enchant.com/api/v1)
@@ -42,6 +44,6 @@ Faraday employs the following technologies.
 * [How to design a REST API](http://blog.octo.com/en/design-a-rest-api/)
 * [REST API Resources](http://www.restapitutorial.com/resources.html)
 
-# Helpful Links
+## Helpful Links
 
 * [Javascript Compatability Table](https://kangax.github.io/compat-table/es6/)
