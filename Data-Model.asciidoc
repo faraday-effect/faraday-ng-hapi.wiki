@@ -18,6 +18,16 @@ Associative table:
 - Have the _many_ end of two (or more) relationships to other tables
 - Include two (or more) foreign keys
 
+== Course vs. Class
+
+Throughout Faraday,
+we distinguish _course_ and _class_ as follows:
+
+course:: An entire course from the course catalog that normally extends over a full term
+   (often a semester)
+class:: A single meeting of a course where instructor and students are present for a
+   scheduled period of time, often 50 or 75 minutes.
+
 = Administravia
 
 These tables are yellow in the ERD.
@@ -157,8 +167,45 @@ This associative table connects a `course` with all its `learning_outcome`s.
 
 = Teaching
 
+These tables are colored violet in the ERD.
+
+The design of these tables attempts to provide meaningful structure
+for capturing relevant information about a course,
+without being so restrictive as to lose contact with reality.
+The model organizes a course into broad _topics_,
+each of which contains multiple _activities_ and _evaluations_.
+An _activity_ is a malleable data structure intended to represent any type of course content,
+including lecture, group discussion, and lab exercises.
+An _evaluation_ captures student performance on a particular activity,
+including the capture of student deliverables for grading.
+
+The `activity` and `evaluation` _tables_ are central to this portion of the data model; they:
+
+- Provide referential integrity in the overall data model
+- Store the details for an activity or evaluation very flexibly
+
+The `details` field of both the `activity` and `evaluation` tables
+contains a JSON object indented to be a flexible and extensible
+format for capturing the details of an activity or evaluation.
+At this early point in the evolution of Faraday,
+we want to ensure flexible means to design and store data related to
+activities and evaluations.
+Given experience with the current system,
+it is possible that some JSON representations
+will be recast as formal entities in the ERD.
+
 == `Topic'
+
+A `course` `offering` is divided into generic, high-level topics.
+Topics are intended to provide basic organization to the course
+without restricting instructors to any particular structure.
+
+`name`:: Brief topic name
+`description`:: Longer description of the topic
+
 == `Activity`
+
+
 == `Intended Outcome`
 == `Class`
 == `Class Activity`
