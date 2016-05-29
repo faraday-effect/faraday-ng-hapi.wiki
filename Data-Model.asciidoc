@@ -200,7 +200,7 @@ A `course` `offering` is divided into generic, high-level topics.
 Topics are intended to provide basic organization to the course
 without restricting instructors to any particular structure.
 
-`name`:: Brief topic name
+`title`:: Brief topic name
 `description`:: Longer description of the topic
 
 == `Activity`
@@ -256,3 +256,11 @@ The `start_time` and `stop_time` provide:
 - A mechanism for comparing actual time spent with the planned `duration` of the `activity`
 
 == `Evaluation`
+
+Stores student performance on an evaluation (e.g., reading, quiz, homework, lab).
+An associative table that joins `student` to `activity`.
+
+`title`:: Name of the evaluation
+`description`:: Detailed description of the evaluation
+`credit`:: Whether the student received credit for this evaluation
+`details`:: JSON object capturing the details of the activity
