@@ -205,12 +205,14 @@ without restricting instructors to any particular structure.
 
 == `Activity`
 
-An `activity` is a single segment of a class
+An `activity` is a learning opportunity 
 with identifiable boundaries and specific learning outcomes.
-Examples include a lecture, group discussion, or lab exercise.
+An activity can be in class (e.g., lecture, group discussion, lab exercise)
+or outside of class (e.g., reading, writing, programming).
 
 `seq`:: Sequence number allowing the activity to be ordered within a `topic`
 `description`:: Description of the activity
+`in_class`:: Whether this activity takes place in class (and takes up class time)
 `duration`:: Expected duration of the activity (minutes)
 `details`:: JSON object capturing the details of the activity
 
