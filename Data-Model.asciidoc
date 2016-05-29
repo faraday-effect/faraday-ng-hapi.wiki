@@ -262,5 +262,14 @@ An associative table that joins `student` to `activity`.
 
 `title`:: Name of the evaluation
 `description`:: Detailed description of the evaluation
-`credit`:: Whether the student received credit for this evaluation
+`due`:: Date and time the evaluation is due
 `details`:: JSON object capturing the details of the activity
+
+== `Submission`
+
+Deliverable submitted by the student as part of completing an evaluation.
+
+`timestamp`:: Date and time of submission
+`comments`:: Comments from the student for the instructor
+`file_path`:: Location of submitted deliverable relative to an upload folder on the server
+`evaluation_id`:: The `evaluation` with which this submission is associated
