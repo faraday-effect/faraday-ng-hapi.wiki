@@ -21,6 +21,12 @@ Faraday employs the following technologies.
 * [_Knex_ SQL query builder](http://knexjs.org/)
 * [_PostgreSQL_ Relational Database](http://www.postgresql.org/)
     * [Easy Mac Install](http://postgresapp.com/)
+* [Socket.IO](http://socket.io/)
+    * [nes](https://github.com/hapijs/nes)&mdash;looks official
+    * [Official hapi docs](http://hapijs.com/api#serverlistener)
+    * [Using hapi.js with Socket.io](http://matt-harrison.com/using-hapi-js-with-socket-io/)
+    * [hapi-io](https://github.com/sibartlett/hapi-io)
+    * [Socket.IO and Hapi.JS](http://www.atroo.de/en/socket-io-hapi-js/)
 
 ## Tool Chain
 
