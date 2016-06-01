@@ -17,6 +17,7 @@ Faraday employs the following technologies.
 
 * [_Node_ Javascript runtime](https://nodejs.org/)
 * [_Hapi_ HTTP API framework](http://hapijs.com/)
+    * [Authentication and Authorization](https://medium.com/@poeticninja/authentication-and-authorization-with-hapi-5529b5ecc8ec)
 * [_Bookshelf_ Javascript ORM](http://bookshelfjs.org/)
 * [_Knex_ SQL query builder](http://knexjs.org/)
 * [_PostgreSQL_ Relational Database](http://www.postgresql.org/)
