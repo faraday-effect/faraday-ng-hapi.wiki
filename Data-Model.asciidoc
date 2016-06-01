@@ -89,7 +89,7 @@ Details on a course.
   (e.g., `200A`).
 `title`:: Title for the course
 `prefix_id`:: Row in the `prefix` table containing the prefix for this course (e.g., 'COS', 'ENP')
-`dept_id``:: Row in the `dept` table of the department from which this course is taught
+`dept_id`:: Row in the `dept` table of the department from which this course is taught
 
 == `Offering`
 
@@ -194,7 +194,7 @@ Given experience with the current system,
 it is possible that some JSON representations
 will be recast as formal entities in the ERD.
 
-== `Topic'
+== `Topic`
 
 A `course` `offering` is divided into generic, high-level topics.
 Topics are intended to provide basic organization to the course
