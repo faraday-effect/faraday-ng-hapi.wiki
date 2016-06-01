@@ -43,6 +43,9 @@ Faraday employs the following technologies.
     * [Atlassian Git Tutorial](https://www.atlassian.com/git/)
     * [Learn Git Branching](http://learngitbranching.js.org/)
     * [Git for Computer Scientists](http://eagain.net/articles/git-for-computer-scientists/)
+    * [Getting Started&mdash;Git](https://yakiloo.com/getting-started-git/)
+* [_Gitflow_]()
+    * [Getting Started&mdash;GitFlow](https://yakiloo.com/getting-started-git-flow/)
 
 ## API Design
 
