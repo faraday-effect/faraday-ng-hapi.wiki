@@ -46,6 +46,8 @@ Faraday employs the following technologies.
     * [Getting Started&mdash;Git](https://yakiloo.com/getting-started-git/)
 * [_Gitflow_](http://nvie.com/posts/a-successful-git-branching-model/)
     * [Getting Started&mdash;GitFlow](https://yakiloo.com/getting-started-git-flow/)
+* [Travis CI](https://travis-ci.org/)
+    * [Testing Multiple Subdirectories](https://lord.io/blog/2014/travis-multiple-subdirs/)
 
 ## API Design
 
