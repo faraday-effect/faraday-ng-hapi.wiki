@@ -57,6 +57,7 @@ Faraday employs the following technologies.
 * [Principles of good RESTful API Design](https://codeplanet.io/principles-good-restful-api-design/)
 * [How to design a REST API](http://blog.octo.com/en/design-a-rest-api/)
 * [REST API Resources](http://www.restapitutorial.com/resources.html)
+* [RESTful HTTP in Practice](https://www.infoq.com/articles/designing-restful-http-apps-roth)
 
 ## Helpful Links
 
