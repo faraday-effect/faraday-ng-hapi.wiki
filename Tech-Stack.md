@@ -31,6 +31,9 @@ Faraday employs the following technologies.
     * [Using hapi.js with Socket.io](http://matt-harrison.com/using-hapi-js-with-socket-io/)
     * [hapi-io](https://github.com/sibartlett/hapi-io)
     * [Socket.IO and Hapi.JS](http://www.atroo.de/en/socket-io-hapi-js/)
+* Testing
+    * [Hapi Lab (testing framework)](https://github.com/hapijs/lab)
+    * [Hapi Code (assertion library)](https://github.com/hapijs/code)
 
 ## Tool Chain
 
