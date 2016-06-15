@@ -13,8 +13,9 @@ Faraday employs the following technologies.
     * [Material Up](http://www.materialup.com/)&mdash;resources, inspiration
     * [Material Palette](http://www.materialpalette.com/)&mdash;color picker
 * Router
-    * http://victorsavkin.com/post/145672529346/angular-router
-    * https://github.com/born2net/ng2-minimal
+    * [Blog post about new router](http://victorsavkin.com/post/145672529346/angular-router)
+    * [Demo project](https://github.com/born2net/ng2-minimal)
+
 ## Server
 
 * [_Node_ Javascript runtime](https://nodejs.org/)
