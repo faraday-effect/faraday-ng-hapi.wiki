@@ -4,12 +4,18 @@
     * List of sections for the currently logged in user
     * `title` is course title
     * `role` is the users relationship with the section
+* /sections/:id
+  * GET
+    * `[{id, prefix, number, title, teacher, start_time, stop_time, days, role}]`
+    * `title` is course title
+    * `role` is the users relationship with the section
 * /sections/:id/attendance
   * POST
     * `{code: string}`
     * Attend the section if possible
   * DELETE -- leave the class if attending
 * /sections/:id/enroll
+  * associates a user to a section of a course 
   * POST, DELETE
 * /sections/:id/users
   * GET
@@ -18,6 +24,7 @@
 * /sections/:id/users/:id/attendance
   * POST, DELETE -- mark attendance for specified user in section (no `code` required)
 * /sections/:id/users/:id/enroll
+  * enrolls a user to a section
   * POST, DELETE
 * /sections/:id/classes
   * POST, DELETE -- start and stop a class for the section
