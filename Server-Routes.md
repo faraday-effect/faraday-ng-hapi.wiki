@@ -10,6 +10,7 @@
     * `title` is course title
     * `role` is the users relationship with the section
 * /sections/:id/attendance
+  * GET -- indicates if the user is currently attending
   * POST
     * `{code: string}`
     * Attend the section if possible
