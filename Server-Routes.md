@@ -1,3 +1,5 @@
+**bold indicates completed & pushed routes**
+
 * **/sections**
   * GET
     * `[{id, prefix, number, title, teacher, start_time, stop_time, days, role}]`
