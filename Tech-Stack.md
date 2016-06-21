@@ -12,9 +12,13 @@ Faraday employs the following technologies.
     * [Materialize](http://materializecss.com/)&mdash;another implementation
     * [Material Up](http://www.materialup.com/)&mdash;resources, inspiration
     * [Material Palette](http://www.materialpalette.com/)&mdash;color picker
-* Router
+* Angular Router
     * [Blog post about new router](http://victorsavkin.com/post/145672529346/angular-router)
+    * [Routing in Angular 2 Revisited](http://blog.thoughtram.io/angular/2016/06/14/routing-in-angular-2-revisited.html)
     * [Demo project](https://github.com/born2net/ng2-minimal)
+* Angular Forms
+    * [Forms Change Proposal](https://docs.google.com/document/u/1/d/1RIezQqE4aEhBRmArIAS1mRIZtWFf6JxN_7B4meyWK0Y/pub)
+    * [Building Forms with Angular 2 RC.2](https://medium.com/@jecelynyeen/building-form-with-latest-technique-in-angular-2-rc-2-f2f0fffc0f6f#.emem4w3e5)
 
 ## Server
 
