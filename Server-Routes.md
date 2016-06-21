@@ -17,7 +17,7 @@
   * DELETE -- leave the class if attending
 * /sections/:id/enroll
   * associates a user to a section of a course 
-  * POST, DELETE
+  * POST
 * /sections/:id/users
   * GET
     * `[{id, first_name, last_name, role}]`
@@ -28,7 +28,11 @@
   * enrolls a user to a section
   * POST, DELETE
 * /sections/:id/classes
-  * POST, DELETE -- start and stop a class for the section
+  * POST, DELETE — start and stop a class for the section
+* /section/:id/classes
+  * GET - get's the actual classes for a course
+* /classes/:id
+  * POST - updates the reflection for the actual class
 * /courses
   * GET
     * `[{prefix, number, title, sections: [{start, stop, days, credits, teacher}]}]`
