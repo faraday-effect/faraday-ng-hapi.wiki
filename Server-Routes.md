@@ -20,7 +20,7 @@
   * POST
 * /sections/:id/users
   * GET
-    * `[{id, first_name, last_name, role}]`
+    * `[{id, first_name, last_name, relationship_to_section}]`
     * List of users for section with relationship
 * /sections/:id/users/:id/attendance
   * POST, DELETE -- mark attendance for specified user in section (no `code` required)
