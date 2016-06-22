@@ -1,14 +1,18 @@
 ## /courses #
   * GET - retrieve all the courses from the db (includes: prefix, department, sections.sectionSchedule)
   * POST - create a new course with the provided information
+
 ## /courses/:id #
   * GET - retrieve the course object associate with :id (includes: prefix, department, sections.sectionSchedule)
   * PUT - updates the given course_id with new information provided
+
 ## /courses/:id/sections #
   * GET - retrieves all the sections for a given course_id (includes: sectionSchedule)
+
 ## /departments #
   * GET - retrieves all the departments from the database
   * POST - creates a new department
+
 ## /departments/:id #
   * GET - retrieves the department object associated with :id
   * PUT - updates the given department_id with the new information provided
