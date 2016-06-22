@@ -25,6 +25,9 @@
 ### /departments/:id/prefixes/:id #
   * POST - Associates a prefix to a department
 
+### /hello #
+  * GET - default NES route that has auth enabled
+
 ### /login #
   * GET - returns the currently logged in user object w/o the password
   * POST - allows a user to login with valid credentials when given an email + password
