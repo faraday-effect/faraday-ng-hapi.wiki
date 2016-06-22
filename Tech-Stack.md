@@ -19,6 +19,15 @@ Faraday employs the following technologies.
 * Angular Forms
     * [Forms Change Proposal](https://docs.google.com/document/u/1/d/1RIezQqE4aEhBRmArIAS1mRIZtWFf6JxN_7B4meyWK0Y/pub)
     * [Building Forms with Angular 2 RC.2](https://medium.com/@jecelynyeen/building-form-with-latest-technique-in-angular-2-rc-2-f2f0fffc0f6f#.emem4w3e5)
+* Embeddable Code Editor Options
+    * [Code Mirror](https://codemirror.net/)
+    * [Ace](https://ace.c9.io/)
+    * [CKEditor](http://ckeditor.com/)
+    * [Tiny MCE](https://www.tinymce.com/)
+    * [Mark It Up](http://markitup.jaysalvat.com/)
+    * [Simple Markdown Editor](https://simplemde.com/)
+    * [Epic Editor (Markdown)](http://epiceditor.com/)
+    * [Firepad (Collaborative?)](https://firepad.io/)
 
 ## Server
 
