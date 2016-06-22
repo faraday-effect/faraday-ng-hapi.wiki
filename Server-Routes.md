@@ -1,3 +1,5 @@
+#Currently Implemented Server Routes#
+
 ### /courses #
   * GET - retrieve all the courses from the db (includes: prefix, department, sections.sectionSchedule)
   * POST - create a new course with the provided information
@@ -22,9 +24,54 @@
 
 ### /departments/:id/prefixes/:id #
   * POST - Associates a prefix to a department
+
 ### /login #
   * GET - returns the currently logged in user object w/o the password
   * POST - allows a user to login with valid credentials when given an email + password
+
+### /logout #
+  * POST - removes the session token from the server's cache and the cookie from the browser's cache
+
+### /nes/auth #
+  * GET - Authenticates NES by creating a cookie for the socket when a valid, logged-in user hits this endpoint
+
+### /prefixes #
+  * GET - retrieves all the prefix objects from the database
+  * POST - creates a new prefix object
+
+### /prefixes/:id #
+  * GET - retrieves a prefix object based on the prefix_id given
+  * PUT - updates the given prefix_id with the new given information
+
+### /sections #
+  * GET - retrieves all the section objects (includes: userRelationship.relationshipType, sectionSchedule, sequence.offering.course.[prefix, department])
+  * POST - Creates a new section object from the given information
+
+### /sections/:id #
+  * GET - retrieves a section object (includes: userRelationship.relationshipType, sectionSchedule, sequence.offering.course.[prefix, department])
+  * PUT - updates a section object with the new given information
+
+### /sections/:id/attendance
+  * GET - Responds with an attending:bool value of whether or not the current user is attending a given section of a class
+  * POST - Marks the student as present once the class has begun
+  * DELETE - Marks the student as signed out if they leave class before the teacher ends class
+
+### /sections/:id/classes #
+  * GET - retrieves the actual class instances for a given section_id
+  * POST - creates an actual class instance so that a professor has official started class
+  * DELETE - Puts an end_time on the null end_time actual class instance and officially ends class
+
+### /terms #
+  * GET - retrieves all the terms from the database
+  * POST - creates a new term with the given information
+
+### /terms/:id #
+  * GET - retrieves the information for a given term from the database
+  * PUT - updates the information for a given term_id with the new information passed in
+
+
+#Deprecated Routes/Information#
+
 * **/sections**
   * GET
     * `[{id, prefix, number, title, teacher, start_time, stop_time, days, role}]`
