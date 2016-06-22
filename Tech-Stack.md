@@ -73,3 +73,4 @@ Faraday employs the following technologies.
 ## Helpful Links
 
 * [Javascript Compatability Table](https://kangax.github.io/compat-table/es6/)
+* [JSON Schema](http://json-schema.org/)
