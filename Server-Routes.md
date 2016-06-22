@@ -69,6 +69,12 @@
   * GET - retrieves the information for a given term from the database
   * PUT - updates the information for a given term_id with the new information passed in
 
+### /users #
+  * GET - retrieves all the users from the database
+  * POST - creates a new user with the given information
+
+### /user/:id #
+  * GET - retrieves information about the current user from the database
 
 #Deprecated Routes/Information#
 
