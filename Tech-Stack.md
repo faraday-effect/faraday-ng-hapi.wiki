@@ -74,3 +74,4 @@ Faraday employs the following technologies.
 
 * [Javascript Compatability Table](https://kangax.github.io/compat-table/es6/)
 * [JSON Schema](http://json-schema.org/)
+    * [STSI JSON Schema Guide](https://spacetelescope.github.io/understanding-json-schema/)
