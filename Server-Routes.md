@@ -1,5 +1,24 @@
-**bold indicates completed & pushed routes**
-
+## /courses
+  * GET - retrieve all the courses from the db (includes: prefix, department, sections.sectionSchedule)
+  * POST - create a new course with the provided information
+## /courses/:id
+  * GET - retrieve the course object associate with :id (includes: prefix, department, sections.sectionSchedule)
+  * PUT - updates the given course_id with new information provided
+## /courses/:id/sections
+  * GET - retrieves all the sections for a given course_id (includes: sectionSchedule)
+## /departments
+  * GET - retrieves all the departments from the database
+  * POST - creates a new department
+## /departments/:id
+  * GET - retrieves the department object associated with :id
+  * PUT - updates the given department_id with the new information provided
+## /departments/:id/prefixes
+  * GET - retrieves all the department objects from the database with their nested prefixes
+## /departments/:id/prefixes/:id
+  * POST - Associates a prefix to a department
+## /login
+  * GET - returns the currently logged in user object w/o the password
+  * POST - allows a user to login with valid credentials when given an email + password
 * **/sections**
   * GET
     * `[{id, prefix, number, title, teacher, start_time, stop_time, days, role}]`
