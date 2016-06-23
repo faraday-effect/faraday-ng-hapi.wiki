@@ -67,6 +67,9 @@
 ### /sections/:id/enroll #
   * POST - Allows a student to self-enroll into a given section_id, prevents against double enrolling in the same section
 
+### /sections/:id/students #
+  *GET - retrieves a list of students from the database for a given section_id
+
 ### /sections/:id/users/:id/attendance #
   * POST - allows a user to be marked as being present to a given section
   * DELETE - allows a user's attendance record to have them marked as being signed out
