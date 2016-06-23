@@ -64,6 +64,9 @@
   * POST - creates an actual class instance so that a professor has official started class
   * DELETE - Puts an end_time on the null end_time actual class instance and officially ends class
 
+### /sections/:id/enroll #
+  * POST - Allows a student to self-enroll into a given section_id, prevents against double enrolling in the same section
+
 ### /terms #
   * GET - retrieves all the terms from the database
   * POST - creates a new term with the given information
