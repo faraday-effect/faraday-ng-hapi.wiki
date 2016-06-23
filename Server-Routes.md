@@ -113,7 +113,7 @@
     * List of users for section with relationship
 * /sections/:id/users/:id/attendance
   * POST, DELETE -- mark attendance for specified user in section (no `code` required)
-* /sections/:id/users/:id/enroll
+* **/sections/:id/users/:id/enroll**
   * enrolls a user to a section
   * POST
 * **/sections/:id/classes**
