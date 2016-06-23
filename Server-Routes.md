@@ -67,6 +67,9 @@
 ### /sections/:id/enroll #
   * POST - Allows a student to self-enroll into a given section_id, prevents against double enrolling in the same section
 
+### /sections/:id/users/:id/enroll #
+  * POST - Allows a user to enroll a user_id in a section_id, prevents against double enrolling in the same section
+
 ### /terms #
   * GET - retrieves all the terms from the database
   * POST - creates a new term with the given information
