@@ -101,7 +101,7 @@
     * `{code: string}`
     * Attend the section if possible
   * DELETE -- leave the class if attending
-* /sections/:id/enroll
+* **/sections/:id/enroll**
   * associates a user to a section of a course 
   * POST
 * /sections/:id/users
@@ -112,7 +112,7 @@
   * POST, DELETE -- mark attendance for specified user in section (no `code` required)
 * /sections/:id/users/:id/enroll
   * enrolls a user to a section
-  * POST, DELETE
+  * POST
 * **/sections/:id/classes**
   * POST, DELETE — start and stop a class for the section
 * **/section/:id/classes**
