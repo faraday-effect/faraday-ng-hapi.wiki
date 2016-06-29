@@ -38,6 +38,9 @@
 ### /nes/auth #
   * GET - Authenticates NES by creating a cookie for the socket when a valid, logged-in user hits this endpoint
 
+### /offering/:id/relationships/{relationships_type_id} #
+  *GET - retrieves a list of users from the database for a given offering_id where the relationship_type_id is specified
+
 ### /prefixes #
   * GET - retrieves all the prefix objects from the database
   * POST - creates a new prefix object
@@ -45,6 +48,12 @@
 ### /prefixes/:id #
   * GET - retrieves a prefix object based on the prefix_id given
   * PUT - updates the given prefix_id with the new given information
+
+### /relationships #
+  * GET - retrieves all the relationship_types for sections/offerings
+
+### /relationships/:id #
+  * GET - retrieves a specific relationship_type object for a sections/offerings
 
 ### /sections #
   * GET - retrieves all the section objects (includes: userRelationship.relationshipType, sectionSchedule, sequence.offering.course.[prefix, department])
@@ -67,8 +76,8 @@
 ### /sections/:id/enroll #
   * POST - Allows a student to self-enroll into a given section_id, prevents against double enrolling in the same section
 
-### /sections/:id/students #
-  *GET - retrieves a list of students from the database for a given section_id
+### /sections/:id/relationships/{relationships_type_id} #
+  *GET - retrieves a list of users from the database for a given section_id where the relationship_type_id is specified
 
 ### /sections/:id/users/:id/attendance #
   * POST - allows a user to be marked as being present to a given section
