@@ -1,7 +1,7 @@
 #Currently Implemented Server Routes#
 
 ### /activities #
-  * not sure what it is supposed to do?
+  * GET - not sure what it is supposed to do?
 
 ### /classes/{actual_class_id}
   * GET - retrieves the actual class instance for a given actual_class_id
