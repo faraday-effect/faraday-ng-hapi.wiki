@@ -1,5 +1,12 @@
 #Currently Implemented Server Routes#
 
+### /activities #
+  * not sure what it is supposed to do?
+
+### /classes/{actual_class_id}
+  * GET - retrieves the actual class instance for a given actual_class_id
+  * PUT - Adds the reflection to an actual class instance
+
 ### /courses #
   * GET - retrieve all the courses from the db (includes: prefix, department, sections.sectionSchedule)
   * POST - create a new course with the provided information
@@ -39,7 +46,11 @@
   * GET - Authenticates NES by creating a cookie for the socket when a valid, logged-in user hits this endpoint
 
 ### /offering/:id/relationships/{relationships_type_id} #
-  *GET - retrieves a list of users from the database for a given offering_id where the relationship_type_id is specified
+  * GET - retrieves a list of users from the database for a given offering_id where the relationship_type_id is specified
+  * POST - associates the current user to a given offering based on the relationship_type_id given
+
+### /ping #
+  * GET - replies pong to test server
 
 ### /prefixes #
   * GET - retrieves all the prefix objects from the database
@@ -77,7 +88,8 @@
   * POST - Allows a student to self-enroll into a given section_id, prevents against double enrolling in the same section
 
 ### /sections/:id/relationships/{relationships_type_id} #
-  *GET - retrieves a list of users from the database for a given section_id where the relationship_type_id is specified
+  * GET - retrieves a list of users from the database for a given section_id where the relationship_type_id is specified
+  * POST - associates the current user to a given section based on the relationship_type_id given
 
 ### /sections/:id/users/:id/attendance #
   * POST - allows a user to be marked as being present to a given section
