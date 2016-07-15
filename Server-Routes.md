@@ -45,9 +45,13 @@
 ### /nes/auth #
   * GET - Authenticates NES by creating a cookie for the socket when a valid, logged-in user hits this endpoint
 
-### /offering/:id/relationships/{relationships_type_id} #
-  * GET - retrieves a list of users from the database for a given offering_id where the relationship_type_id is specified
-  * POST - associates the current user to a given offering based on the relationship_type_id given
+### /offering/:id/outcomes #
+  * GET - retrieves a list of learning outcomes for a given offering_id includes the offering object and knowledge_areas nested
+  * POST - creates a new learning outcome and associates it to the given offering_id
+
+### /offering/:id/outcomes/:id #
+  * GET - retrieves the specific learning outcome object for the given learning_outcome_id
+  * PUT - updates the associated learning outcome object for the given learning_outcome_id with the new payload params
 
 ### /ping #
   * GET - replies pong to test server
