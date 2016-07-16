@@ -32,6 +32,14 @@
 ### /departments/:id/prefixes/:id #
   * POST - Associates a prefix to a department
 
+### /knowledgearea #
+  * GET - retrieves all the knowledge area objects from the database
+  * POST - creates a new knowledge area
+
+### /knowledgearea/:id #
+  * GET - retrieves a single knowledge area's information from the database
+  * PUT - updates the given knowledge area's id with the new information provided
+
 ### /hello #
   * GET - default NES route that has auth enabled
 
