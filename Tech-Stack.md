@@ -67,6 +67,10 @@ Faraday employs the following technologies.
     * [Getting Started&mdash;GitFlow](https://yakiloo.com/getting-started-git-flow/)
 * [Travis CI](https://travis-ci.org/)
     * [Testing Multiple Subdirectories](https://lord.io/blog/2014/travis-multiple-subdirs/)
+* Testing
+    * http://googletesting.blogspot.com/2015/04/just-say-no-to-more-end-to-end-tests.html
+    * http://www.protractortest.org/#/style-guide
+    * http://www.protractortest.org/#/api
 
 ## API Design
 
