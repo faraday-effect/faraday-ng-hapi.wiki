@@ -79,7 +79,7 @@
   * GET - retrieves a specific relationship_type object for a sections/offerings
 
 ### /sections #
-  * GET - retrieves all the section objects (includes: userRelationship.relationshipType, sectionSchedule, sequence.offering.course.[prefix, department])
+  * GET - retrieves all the section objects from the database (includes: users, relationship_ids, sectionSchedule, sequence.offering.course.[prefix, department])
   * POST - Creates a new section object from the given information
 
 ### /sections/:id #
@@ -124,3 +124,6 @@
 
 ### /user/:id #
   * GET - retrieves information about the current user from the database
+
+### /user/:id/sections #
+  * GET - gets the sections that a given user_id has a relationship to
